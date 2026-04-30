@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="D'Aarius C. Clemmons">
+    <meta name="description" content="God of War lore, Kratos story, Norse mythology, Greek mythology, PlayStation gaming, action adventure, character analysis">
+    <title>Contact - God of War Lore</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        form {
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        fieldset {
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 2px solid #333;
+        }
+
+        legend {
+            font-weight: bold;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 5px;
+            margin-top: 5px;
+        }
+
+        .submit-btn {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background-color: darkred;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Contact the Gods</h1>
+</header>
+
+<form>
+
+    <!-- PERSONAL INFO -->
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="password">Create Password:</label>
+        <input type="password" id="password" name="password">
+    </fieldset>
+
+    <!-- FEEDBACK -->
+    <fieldset>
+        <legend>Your Experience...The Gods are listening</legend>
+
+        <label for="message">Your Feedback:</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <label>Favorite Realm:</label>
+
+        <input type="radio" id="midgard" name="realm" value="midgard">
+        <label for="midgard">Midgard</label>
+
+        <input type="radio" id="asgard" name="realm" value="asgard">
+        <label for="asgard">Asgard</label>
+
+        <input type="radio" id="helheim" name="realm" value="helheim">
+        <label for="helheim">Helheim</label>
+
+        <label>What do you want more of?</label>
+        <input type="checkbox" name="content" value="lore"> Lore
+        <input type="checkbox" name="content" value="characters"> Characters
+        <input type="checkbox" name="content" value="weapons"> Weapons
+    </fieldset>
+
+    <!-- DROPDOWN -->
+    <fieldset>
+        <legend>Stay Connected</legend>
+
+        <label for="updates">Subscribe for updates:</label>
+        <select id="updates" name="updates">
+            <option value="yes">Yes, sign me up</option>
+            <option value="no">No thanks</option>
+        </select>
+    </fieldset>
+
+    <!-- SUBMIT -->
+    <input type="submit" value="Submit" class="submit-btn">
+
+</form>
+
+<footer>
+    <p>Assignment Due Date: April 30, 2026</p>
+</footer>
+
+</body>
+</html>
